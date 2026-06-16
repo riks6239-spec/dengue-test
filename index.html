@@ -1,0 +1,61 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Dengue Risk Detection</title>
+    <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;600&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+    <header class="lang-switcher">
+        <button class="lang-btn active" onclick="changeLanguage('en', this)">English</button>
+        <button class="lang-btn" onclick="changeLanguage('bn', this)">বাংলা</button>
+        <button class="lang-btn" onclick="changeLanguage('hi', this)">हिंदी</button>
+    </header>
+
+    <main class="container">
+
+        <section id="home">
+            <div class="disclaimer" id="txt-disclaimer"></div>
+            <h1 id="txt-title"></h1>
+            <p id="txt-subtitle"></p>
+
+            <img src="https://img.freepik.com/free-photo/doctor-explaining-report-patient-clinic_23-2148213968.jpg" alt="Doctor explaining medical report" class="hero-img">
+
+            <div class="input-group">
+                <label for="username" id="lbl-name" class="input-label"></label>
+                <input type="text" id="username" class="name-input" placeholder="" autocomplete="off">
+            </div>
+
+            <button class="btn-start" id="txt-btn" onclick="startAssessment()"></button>
+        </section>
+
+        <section id="assessment" style="display: none;">
+            <div id="q-counter"></div>
+            <button id="prev-btn" onclick="prevQuestion()">← Previous Question</button>
+
+            <h2 id="question"></h2>
+
+            <div class="btn-group" id="buttons">
+                <button class="btn yes" onclick="answer(true)" aria-label="Yes">Yes</button>
+                <button class="btn no" onclick="answer(false)" aria-label="No">No</button>
+            </div>
+
+            <div id="result" style="display: none;">
+                <h2 id="result-title"></h2>
+                <p id="result-percent"></p>
+                <p id="result-desc"></p>
+                
+                <p id="email-status" class="status-msg"></p>
+
+                <button class="restart-btn" onclick="restart()">🔄 Restart Assessment</button>
+            </div>
+        </section>
+
+    </main>
+
+    <script src="script.js"></script>
+</body>
+</html>
