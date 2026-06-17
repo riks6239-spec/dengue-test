@@ -1,7 +1,7 @@
 // ==========================================
 // CONFIGURATION: ADD YOUR WEB3FORMS KEY HERE
 // ==========================================
-const WEB3FORMS_ACCESS_KEY = "4acf1b0d-07da-45d2-ba58-2bf9be2940bb"; 
+//const WEB3FORMS_ACCESS_KEY = "4acf1b0d-07da-45d2-ba58-2bf9be2940bb"; 
 // Get your free key instantly at https://web3forms.com/
 
 const translations = {
