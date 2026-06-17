@@ -33,7 +33,7 @@ const translations = {
         title: "ডেঙ্গু বিপদ শনাক্ত পরীক্ষা",
         subtitle: "কিছু প্রশ্নের মাধ্যমে ঝুঁকি যাচাই করুন",
         nameLabel: "রোগীর নাম লিখুন:",
-        namePlaceholder: "যেমন: করিম রহমান",
+        namePlaceholder: "যেমন: দয়াল দেব",
         nameAlert: "দয়া করে পরীক্ষা শুরু করার আগে একটি নাম লিখুন।",
         btn: "পরীক্ষা শুরু করুন →",
         questionLabel: "প্রশ্ন",
